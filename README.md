@@ -182,6 +182,7 @@ Do not include sensitive info in the SQL export.
 
 ---
 
-## License
+## Admin Login Credentials
 
-MIT
+email: Admin1@gmail.com
+password: Admin1@gmail.com
